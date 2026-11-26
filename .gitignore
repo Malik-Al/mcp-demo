@@ -1,0 +1,16 @@
+# секреты
+.env
+
+# виртуальное окружение
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE / ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
